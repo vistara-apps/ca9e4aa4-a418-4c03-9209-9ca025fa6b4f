@@ -1,0 +1,14 @@
+{
+  "name": "VoiceVerse",
+  "description": "VoiceVerse is a Base Mini App built with Zara.",
+  "image": "https://dummyimage.com/1200x628/0a0b0d/ffffff.png&text=OG",
+  "external_url": "https://ca9e4aa4-a418-4c03-9209-9ca025fa6b4f.vercel.app",
+  "properties": {
+    "app": {
+      "name": "VoiceVerse",
+      "description": "VoiceVerse is a Base Mini App built with Zara.",
+      "url": "https://ca9e4aa4-a418-4c03-9209-9ca025fa6b4f.vercel.app",
+      "icon": "https://0co.to/images/zara-2.png"
+    }
+  }
+}

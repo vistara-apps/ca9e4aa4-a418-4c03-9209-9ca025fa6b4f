@@ -10,7 +10,7 @@
     "iconUrl": "https://voiceverse.app/icon.png",
     "splashImageUrl": "https://voiceverse.app/splash.png",
     "splashBackgroundColor": "#141416",
-    "homeUrl": "https://voiceverse.app",
-    "webhookUrl": "https://voiceverse.app/api/webhook"
+    "homeUrl": "https://app-25fa6b4f-otk8.vercel.app",
+    "webhookUrl": "https://app-25fa6b4f-otk8.vercel.app/api/webhook"
   }
 }
