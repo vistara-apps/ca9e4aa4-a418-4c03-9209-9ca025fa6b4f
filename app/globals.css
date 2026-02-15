@@ -1,0 +1,43 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* BASE theme - dark blue background, Base blue accents */
+  --color-bg: hsl(220, 30%, 8%);
+  --color-fg: hsl(210, 20%, 98%);
+  --color-accent: #0052ff;
+  --color-surface: hsl(220, 25%, 12%);
+  --color-border: hsl(220, 20%, 20%);
+  --color-primary: #0052ff;
+  --color-success: hsl(140, 70%, 50%);
+  --color-danger: hsl(0, 70%, 50%);
+}
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+html,
+body {
+  max-width: 100vw;
+  overflow-x: hidden;
+  background-color: var(--color-bg);
+  color: var(--color-fg);
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
